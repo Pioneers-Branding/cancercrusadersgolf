@@ -1,0 +1,129 @@
+/* DPDP Act 2023 / NMC compliance styles: footer disclaimers, form consent, cookie banner */
+
+/* ---------- Footer disclaimers ---------- */
+.compliance-footer {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+.compliance-footer .compliance-links {
+  margin: 0 0 8px;
+}
+.compliance-footer .compliance-links a {
+  color: inherit;
+  text-decoration: underline;
+  margin: 0 4px;
+}
+.compliance-footer .compliance-note {
+  margin: 0 auto 6px;
+  max-width: 960px;
+  opacity: 0.9;
+}
+/* Footer for standalone (Bootstrap 5) pages without the theme footer */
+.compliance-standalone {
+  background: #1d2636;
+  color: #e6e6e6;
+  padding: 18px 16px;
+  margin-top: 30px;
+}
+
+/* ---------- Form privacy notice + consent ---------- */
+.consent-block {
+  margin: 12px 0 16px;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: left;
+}
+.consent-block .privacy-notice {
+  margin: 0 0 8px;
+}
+.consent-block .privacy-notice a,
+.consent-block .consent-label a {
+  text-decoration: underline;
+}
+.consent-block .consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-weight: normal;
+  cursor: pointer;
+  margin: 0;
+}
+.consent-block .consent-label input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  -webkit-appearance: checkbox;
+  appearance: auto;
+  position: static;
+  opacity: 1;
+}
+
+/* ---------- Cookie consent banner ---------- */
+.cookie-banner {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 99999;
+  max-width: 760px;
+  margin: 0 auto;
+  background: #1d2636;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+  padding: 16px 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.cookie-banner p {
+  margin: 0;
+  flex: 1 1 320px;
+  color: #fff;
+}
+.cookie-banner a {
+  color: #fff;
+  text-decoration: underline;
+}
+.cookie-banner .cookie-actions {
+  display: flex;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+.cookie-banner button {
+  border: 1px solid #fff;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  background: transparent;
+  color: #fff;
+}
+.cookie-banner button.cookie-accept {
+  background: #fff;
+  color: #1d2636;
+}
+
+/* ---------- Policy pages ---------- */
+.policy-content {
+  padding: 30px 0 50px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.policy-content h2 {
+  font-size: 22px;
+  margin: 28px 0 10px;
+}
+.policy-content ul {
+  margin: 0 0 14px 20px;
+  list-style: disc;
+}
+.policy-content li {
+  margin-bottom: 6px;
+}

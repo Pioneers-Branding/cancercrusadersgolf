@@ -11,8 +11,12 @@ $senderName = isset( $_POST['name'] ) ? preg_replace( "/[^\.\-\' a-zA-Z0-9]/", "
 $senderEmail = isset( $_POST['email'] ) ? preg_replace( "/[^\.\-\_\@a-zA-Z0-9]/", "", $_POST['email'] ) : "";
 $message = isset( $_POST['msg'] ) ? preg_replace( "/(From:|To:|BCC:|CC:|Subject:|Content-Type:)/", "", $_POST['msg'] ) : "";
 
-// If all values exist, send the email
-if ( $senderName && $senderEmail && EMAIL_SUBJECT && $message ) {
+// DPDP Act 2023: the visitor must give explicit consent before we process their data
+$consentGiven = isset( $_POST['data_consent'] ) && $_POST['data_consent'] === 'yes';
+
+// If all values exist and consent was given, send the email
+if ( $consentGiven && $senderName && $senderEmail && EMAIL_SUBJECT && $message ) {
+  $message .= "\n\n[Data processing consent: given via website form on " . date( 'Y-m-d H:i:s' ) . "]";
   $recipient = RECIPIENT_NAME . " <" . RECIPIENT_EMAIL . ">";
   $headers = "From: " . $senderName . " <" . $senderEmail . ">";
   $success = mail( $recipient, EMAIL_SUBJECT, $message, $headers );
